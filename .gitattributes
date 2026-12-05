@@ -1,0 +1,10 @@
+# keep Unix line endings so scripts/Dockerfiles work on Linux, Azure and Docker
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.py text eol=lf
+*.bicep text eol=lf
+*.yml text eol=lf
+*.png binary
+*.pdf binary
+*.pptx binary
+*.joblib binary

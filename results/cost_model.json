@@ -1,0 +1,27 @@
+{
+  "assumptions": {
+    "vm": "Standard_D2as_v5",
+    "vm_usd_per_hour": 0.086,
+    "lb_usd_per_hour": 0.025,
+    "period_hours": 336.0
+  },
+  "fixed_peak_sized_fleet": {
+    "instances": 6,
+    "instance_hours": 2016.0,
+    "usd": 181.78
+  },
+  "fixed_min_fleet_2": {
+    "instances": 2,
+    "instance_hours": 672.0,
+    "usd": 66.19,
+    "minutes_cpu_over_80pct": 325,
+    "max_p95_latency_ms": 1226.4
+  },
+  "autoscaled_fleet": {
+    "instance_hours": 696.9,
+    "usd": 68.33,
+    "minutes_cpu_over_80pct": 0,
+    "max_p95_latency_ms": 120.0
+  },
+  "saving_vs_peak_sized_pct": 62.4
+}

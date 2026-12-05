@@ -1,0 +1,5 @@
+appUrl=http://ecobuy-qksywwdcairku.southindia.cloudapp.azure.com
+vmss=ecobuy-web-vmss
+appInsights=ecobuy-appi
+autoscale=ecobuy-autoscale
+resourceGroup=rg-ecobuy-compute

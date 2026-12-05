@@ -1,0 +1,32 @@
+# --- secrets & local credentials (never commit) ---
+.secrets/
+.env
+*.env
+*.pem
+*.key
+*.pfx
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- generated docs (rebuild with ../_shared/md2pdf.py; PDFs are kept) ---
+docs/*.html
+
+# --- logs / OS / editor ---
+*.log
+.deploy.log
+.infra.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- module specific ---
+# load-test raw data can be regenerated with scripts/load_test.py
+# results/loadtest_requests.csv
+!results/loadtest_console.log

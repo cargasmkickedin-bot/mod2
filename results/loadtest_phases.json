@@ -1,0 +1,30 @@
+[
+  {
+    "phase": "baseline",
+    "start": "2026-12-05T09:31:32.247237+00:00",
+    "end": "2026-12-05T09:34:32.308023+00:00",
+    "virtual_users": 2,
+    "rounds_per_request": 150000
+  },
+  {
+    "phase": "pre-sale ramp",
+    "start": "2026-12-05T09:34:32.308057+00:00",
+    "end": "2026-12-05T09:37:32.756963+00:00",
+    "virtual_users": 8,
+    "rounds_per_request": 150000
+  },
+  {
+    "phase": "flash-sale peak",
+    "start": "2026-12-05T09:37:32.757001+00:00",
+    "end": "2026-12-05T09:48:34.035275+00:00",
+    "virtual_users": 24,
+    "rounds_per_request": 150000
+  },
+  {
+    "phase": "cool-down",
+    "start": "2026-12-05T09:48:34.035296+00:00",
+    "end": "2026-12-05T09:53:34.144908+00:00",
+    "virtual_users": 2,
+    "rounds_per_request": 150000
+  }
+]
